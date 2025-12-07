@@ -1,0 +1,288 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tugas PIE - Dhiwa Ulung Kaban</title>
+    <style>
+        /* --- PENGATURAN GAYA (CSS) --- */
+        :root {
+            --primary-color: #1a252f; /* Warna biru gelap formal */
+            --secondary-color: #2c3e50;
+            --accent-color: #3498db;
+            --bg-color: #f8f9fa;
+            --text-color: #212529;
+            --box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        body {
+            font-family: 'Times New Roman', Times, serif; /* Font Akademis */
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-color);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 40px auto;
+            background: white;
+            padding: 50px;
+            box-shadow: var(--box-shadow);
+            border-radius: 8px;
+            border-top: 5px solid var(--accent-color); /* Aksen garis biru di atas */
+        }
+
+        /* --- IDENTITAS MAHASISWA --- */
+        header {
+            text-align: center;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 30px;
+            margin-bottom: 40px;
+        }
+
+        .student-info {
+            background-color: #e8f4fd; /* Latar biru muda lembut */
+            padding: 15px;
+            border-radius: 8px;
+            display: inline-block;
+            margin-bottom: 20px;
+            border: 1px solid #b6e0fe;
+        }
+
+        .student-info p {
+            margin: 0;
+            font-family: Arial, sans-serif; /* Font beda biar kontras */
+            font-size: 14px;
+            color: var(--secondary-color);
+        }
+
+        .student-info strong {
+            color: var(--primary-color);
+        }
+
+        h1 {
+            color: var(--primary-color);
+            font-size: 26px;
+            margin-top: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .subtitle {
+            font-size: 16px;
+            color: #666;
+            font-style: italic;
+        }
+
+        /* --- KONTEN ARTIKEL --- */
+        h2 {
+            color: var(--secondary-color);
+            border-left: 5px solid var(--accent-color);
+            padding-left: 15px;
+            margin-top: 40px;
+            font-size: 20px;
+        }
+
+        h3 {
+            font-size: 18px;
+            color: #444;
+            margin-top: 25px;
+            font-weight: bold;
+        }
+
+        p {
+            margin-bottom: 15px;
+            text-align: justify;
+        }
+
+        /* --- TABEL DATA --- */
+        .table-wrapper {
+            overflow-x: auto; /* Agar bisa digeser di HP */
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+        }
+
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary-color);
+            color: white;
+            text-align: center;
+        }
+
+        td {
+            text-align: center;
+        }
+
+        td:first-child {
+            text-align: left; /* Kolom pertama rata kiri */
+        }
+
+        tr:nth-child(even) {
+            background-color: #f2f2f2;
+        }
+
+        tr:hover {
+            background-color: #e9ecef; /* Efek saat mouse lewat */
+        }
+
+        .highlight {
+            font-weight: bold;
+            color: #c0392b; /* Merah untuk angka penting */
+        }
+
+        .source-text {
+            font-size: 12px;
+            color: #777;
+            display: block;
+            margin-top: 5px;
+            text-align: center;
+            font-style: italic;
+        }
+
+        /* --- DAFTAR PUSTAKA & FOOTER --- */
+        ul {
+            padding-left: 20px;
+        }
+
+        li {
+            margin-bottom: 10px;
+        }
+
+        footer {
+            margin-top: 60px;
+            padding-top: 20px;
+            border-top: 1px solid #eee;
+            font-size: 12px;
+            text-align: center;
+            color: #999;
+            font-family: Arial, sans-serif;
+        }
+
+        /* --- RESPONSIF (HP) --- */
+        @media (max-width: 600px) {
+            .container {
+                margin: 0;
+                border-radius: 0;
+                padding: 20px;
+            }
+            h1 { font-size: 20px; }
+            table { font-size: 12px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="student-info">
+                <p><strong>Nama:</strong> Dhiwa Ulung Kaban</p>
+                <p><strong>NIM:</strong> 2561316019</p>
+            </div>
+
+            <h1>Analisis Fenomena Tingginya Pengangguran Usia Muda dan Lulusan Vokasi</h1>
+            <p class="subtitle">Tugas Pengganti: Analisis Fenomena dan Data Ketenagakerjaan</p>
+        </header>
+
+        <section id="pendahuluan">
+            <h2>A. Pendahuluan</h2>
+            <h3>1. Latar Belakang</h3>
+            <p>Ketenagakerjaan merupakan indikator makroekonomi utama yang mencerminkan kesehatan ekonomi suatu negara. Di Indonesia, isu ini menjadi krusial karena adanya momentum bonus demografi. Namun, bonus ini dapat berubah menjadi bencana demografi jika angkatan kerja muda gagal terserap oleh pasar kerja.</p>
+            
+            <h3>2. Alasan Memilih Fenomena</h3>
+            <p>Penulis memilih fenomena "Pengangguran Usia Muda", khususnya tingginya Tingkat Pengangguran Terbuka (TPT) pada lulusan sekolah vokasi (SMK). Fenomena ini paradoksal; sekolah kejuruan yang didesain siap kerja justru menjadi penyumbang angka pengangguran tertinggi.</p>
+        </section>
+
+        <section id="fenomena">
+            <h2>B. Fenomena Ketenagakerjaan</h2>
+            <p>Secara naratif, meskipun ekonomi pulih pasca-pandemi, kelompok usia muda (15-24 tahun) menghadapi tantangan berat. Terjadi ketidaksesuaian (<em>mismatch</em>) antara kompetensi lulusan dengan kebutuhan industri. Banyak lulusan SMK terjebak masa tunggu kerja yang lama atau masuk ke sektor informal, berdampak pada ketergantungan ekonomi terhadap orang tua.</p>
+        </section>
+
+        <section id="data">
+            <h2>C. Data Pendukung</h2>
+            <p>Berikut adalah perbandingan data TPT berdasarkan pendidikan tertinggi (Agustus 2023 - Agustus 2024):</p>
+            
+            <div class="table-wrapper">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Kategori Pendidikan</th>
+                            <th>TPT Ags 2023 (%)</th>
+                            <th>TPT Ags 2024 (%)</th>
+                            <th>Perubahan</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>SMK (Vokasi)</strong></td>
+                            <td class="highlight">9,31</td>
+                            <td class="highlight">9,01</td>
+                            <td>Turun 0,30</td>
+                        </tr>
+                        <tr>
+                            <td>SMA</td>
+                            <td>8,15</td>
+                            <td>7,05</td>
+                            <td>Turun 1,10</td>
+                        </tr>
+                        <tr>
+                            <td>Diploma/Sarjana</td>
+                            <td>5,18</td>
+                            <td>5,25</td>
+                            <td>Naik 0,07</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Rata-rata Nasional</strong></td>
+                            <td><strong>5,32</strong></td>
+                            <td><strong>4,91</strong></td>
+                            <td><strong>Turun 0,41</strong></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <span class="source-text">Sumber Data: Badan Pusat Statistik (BPS), Berita Resmi Statistik Keadaan Ketenagakerjaan (2024).</span>
+            
+            <h3>Makna Data</h3>
+            <p>Data menunjukkan bahwa meskipun pengangguran nasional turun, <strong>lulusan SMK konsisten menjadi penyumbang pengangguran tertinggi</strong> (9,01% pada 2024). Ini mengindikasikan masalah struktural yang serius pada pendidikan vokasi.</p>
+        </section>
+
+        <section id="analisis">
+            <h2>D. Analisis</h2>
+            <p><strong>1. Kaitan Fenomena & Data:</strong> Data BPS mengonfirmasi bahwa lulusan SMK adalah kelompok paling rentan. Penurunan 0,30% belum cukup signifikan untuk menggeser posisi SMK sebagai penyumbang TPT tertinggi.</p>
+            <p><strong>2. Penyebab & Solusi:</strong> Penyebab utama adalah kurikulum yang belum <em>link and match</em> dengan industri serta dampak otomatisasi. Solusinya adalah revitalisasi pendidikan vokasi secara konkret dan perluasan program pemagangan.</p>
+        </section>
+
+        <section id="kesimpulan">
+            <h2>E. Kesimpulan</h2>
+            <p>Pengangguran usia muda, khususnya lulusan SMK, masih menjadi tantangan utama. Diperlukan kolaborasi erat antara institusi pendidikan dan industri untuk memastikan kurikulum relevan dengan pasar kerja masa depan.</p>
+        </section>
+
+        <section id="pustaka">
+            <h2>Daftar Pustaka</h2>
+            <ul>
+                <li>Badan Pusat Statistik. (2024). <em>Keadaan Ketenagakerjaan Indonesia Agustus 2024</em>. Jakarta: BPS.</li>
+                <li>Badan Pusat Statistik. (2023). <em>Keadaan Ketenagakerjaan Indonesia Agustus 2023</em>. Jakarta: BPS.</li>
+                <li>Kementerian Ketenagakerjaan RI. (2024). <em>Laporan Analisis Ketenagakerjaan</em>. Jakarta: Kemnaker.</li>
+            </ul>
+        </section>
+
+        <footer>
+            <p>Tugas disusun oleh <strong>Dhiwa Ulung Kaban</strong> (2561316019)</p>
+            <p>&copy; 2025 Program Studi Bisnis Digital</p>
+        </footer>
+    </div>
+
+</body>
+</html>
